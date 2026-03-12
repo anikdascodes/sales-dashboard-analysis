@@ -1,0 +1,19 @@
+﻿# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Jupyter and local tooling
+.ipynb_checkpoints/
+tmp/
+.uv-cache/
+
+# Generated intermediate data
+data/processed/*.csv
+.mplconfig/
